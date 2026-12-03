@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    "a",
+    "p",
+    "c"
+  ],
+  "gates": [
+    {
+      "id": "g1",
+      "type": "OR",
+      "in": [
+        "a",
+        "p"
+      ]
+    },
+    {
+      "id": "g2",
+      "type": "AND",
+      "in": [
+        "c",
+        "g1"
+      ]
+    },
+    {
+      "id": "g3",
+      "type": "AND",
+      "in": [
+        "a",
+        "p"
+      ]
+    }
+  ],
+  "outputs": {
+    "couper": "g2",
+    "rouge": "g3"
+  }
+}

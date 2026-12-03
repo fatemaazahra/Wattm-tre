@@ -1,0 +1,16 @@
+{
+  "liste": [
+    {
+      "jusqua": 100,
+      "prix": 0.9
+    },
+    {
+      "jusqua": 200,
+      "prix": 1.1
+    },
+    {
+      "jusqua": null,
+      "prix": 1.4
+    }
+  ]
+}
