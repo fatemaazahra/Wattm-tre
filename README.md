@@ -1,6 +1,6 @@
 # ⚡ Wattmètre
 
-### Projet n°26 — ESIAM Oujda
+### Projet — ESIAM Oujda
 
 - **Réalisé par :** Fatima Azzahra Talhaoui
 - **Niveau :** 1re année
