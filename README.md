@@ -53,3 +53,6 @@ Il aide les familles et les petits commerces à mieux comprendre et gérer leur 
 Ce projet m'a permis d'appliquer les notions d'architecture des ordinateurs à un problème concret et de développer mes compétences en calcul, en représentation des données et en résolution de problèmes.
 
 [Consulter le projet pédagogique](https://archi-des-ordinateurs-et-algo-esiam.vercel.app/projets.html#p26)
+## 📸 Aperçu du logiciel
+
+![Interface du Wattmètre](./63e960f9-a744-4b51-9844-82d543f6db34.jpeg)
